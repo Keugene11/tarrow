@@ -1,8 +1,13 @@
 # Tarrow
 
-**An AI agent that knows your life, and does the work.** Tarrow interviews you, keeps a living "life file" on you, then researches, plans and takes action on your goals, showing every step while it works (for 10 seconds or 45 minutes).
+**An AI assistant that interviews you about your goals and gives you life advice to help you reach your goals.**
 
 Live: https://tarrow.vercel.app · iOS + Android: Capacitor shell in `ios/` and `android/`
+
+- AI personal assistant that starts by interviewing you about your goals, then works toward them with you
+- Starts with an onboarding experience where you answer questions about your values, what you hope to accomplish in the next 6 months, year, 5 years, etc.
+- Partly inspired by products like Muse and Instinct, after I was disappointed by how little context they had about my life
+- UI inspired by Claude Code in the terminal
 
 ## What it does
 
